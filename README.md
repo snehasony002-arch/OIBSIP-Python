@@ -1,39 +1,50 @@
-# OIBSIP Python Programming Internship
+ OIBSIP Python Programming Internship
 
-This repository contains the projects completed during the **Oasis Infobyte Python Programming Internship**.
+This repository contains the projects completed during the Oasis Infobyte Python Programming Internship.
 
-## Projects
+ 📂 Projects
 
-### 📌 Task 1 - BMI Calculator
+📌 Task 1 - BMI Calculator
 A Python GUI application developed using Tkinter that calculates Body Mass Index (BMI), categorizes the result, saves records to a CSV file, and displays calculation history.
 
-**Features**
-- GUI using Tkinter
-- BMI Calculation
-- BMI Category Detection
-- Input Validation
-- Save Records to CSV
-- View History
-- Clear & Exit Buttons
+Features
+- BMI calculation
+- BMI category detection
+- Input validation
+- Calculation history
+- CSV record storage
+- User-friendly GUI
+  
+📌 Task 2 - Random Password Generator
+A Tkinter-based application that generates secure random passwords based on the user-specified length.
+Features
+- Generate random passwords
+- Custom password length
+- Copy password to clipboard
+- Clear fields
+- Simple graphical interface
 
-**Technologies Used**
+📌 Task 3 - Weather App
+A Python GUI application that fetches real-time weather information using the OpenWeather API.
+
+Features
+- Search weather by city
+- Displays temperature
+- Feels like temperature
+- Humidity
+- Wind speed
+- Weather description
+- Error handling
+- Clean and responsive GUI
+
+🛠 Technologies Used
+
 - Python
 - Tkinter
+- Requests Library
 - CSV
-- OS Module
+- OpenWeather API
 
----
-
-### 📌 Task 2 - Random Password Generator
-*To be added.*
-
----
-
-### 📌 Task 3 - Weather App
-*To be added.*
-
-## Author
-
-**Sneha Sony**
-
-**Internship:** Oasis Infobyte Python Programming Internship
+👩‍💻 Author
+Sneha Sony
+Completed as part of the Oasis Infobyte Python Programming Internship (OIBSIP).
